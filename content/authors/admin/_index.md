@@ -1,6 +1,6 @@
 ---
 title: Artur Obminski
-role: Scientific Project Officer
+role: Data Scientist
 bio: ""
 interests:
   - Algorithmic and AI systems
