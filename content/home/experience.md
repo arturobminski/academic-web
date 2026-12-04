@@ -8,7 +8,7 @@ experience:
   date_start: '2026-09-15'
   description: "  * Applied data scientist analyzing and auditing algorithmic and AI systems, datasets, and risk assessments\n  * Providing scientific and technical guidance to the regulation of very large online platforms (VLOP) and search engines (VLOSE) based on the Digital Services Act\n  * Collaborating with legal and policy colleagues in DG CNECT, academic researchers, and civil society\n  "
   location: Brussels, Belgium
-  title: Scientific Policy Officer
+  title: Data Scientist
 - company: Whispr Group
   company_url: https://www.whisprgroup.com/
   date_end: '2026-09-15'
